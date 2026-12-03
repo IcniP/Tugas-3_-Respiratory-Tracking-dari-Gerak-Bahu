@@ -108,10 +108,10 @@ Terlihat bahwa setelah melewati *Hampel despike → Linear detrend → Zero-phas
 
 | Skenario Kecepatan Napas | Hitungan Manual / Target (BPM) | Metode A · Klasik (BPM) | Galat A | Metode B · Pose (BPM) | Galat B | Catatan Kondisi |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| Napas Pelan | 10 BPM | *(isi hasil uji)* | *(isi)* | *(isi hasil uji)* | *(isi)* | Cahaya ruang normal, duduk tenang |
-| Napas Normal | 15 BPM | *(isi hasil uji)* | *(isi)* | *(isi hasil uji)* | *(isi)* | Cahaya ruang normal, duduk tenang |
-| Napas Cepat | 22 BPM | *(isi hasil uji)* | *(isi)* | *(isi hasil uji)* | *(isi)* | Cahaya ruang normal, duduk tenang |
-| Sedikit Bergerak / Cahaya Redup | 15 BPM | *(isi hasil uji)* | *(isi)* | *(isi hasil uji)* | *(isi)* | Uji ketahanan gerak ringan |
+| Napas Pelan | 10 BPM | 12 | 11.4 |  |  | Cahaya ruang normal, duduk tenang |
+| Napas Normal | 15 BPM | 13 | | 16.3 |  | Cahaya ruang normal, duduk tenang |
+| Napas Cepat | 22 BPM |  |  |  |  | Cahaya ruang normal, duduk tenang |
+| Sedikit Bergerak / Cahaya Redup | 15 BPM |  |  |  |  | Uji ketahanan gerak ringan |
 
 ---
 
